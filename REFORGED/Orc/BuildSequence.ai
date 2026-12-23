@@ -2005,6 +2005,7 @@ endfunction
 function build_sequence_VersusUndead takes nothing returns nothing
 if tier == 3 then
 
+    call BuildUnit(1, uBESTIARY, 90)
     call BuildUnit(1, hero[1], 140)
     call BuildUnit(1, hero[2], 130)
     call BuildUnit(1, hero[3], 130)
@@ -2033,6 +2034,7 @@ if tier == 3 then
 
 elseif tier == 2 then
 
+    call BuildUnit(1, uBESTIARY, 90)
     call BuildUnit(1, hero[1], 130)
     call BuildUnit(1, hero[2], 120)
     call BuildUnit(10, uRAIDER, 40)
